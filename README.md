@@ -69,3 +69,5 @@ python3 Tools/daytape_bridge.py --pairing pairing.json --stdio
 原声通过 HTTPS 上传用户的 Drive，尚未额外实现端到端加密；电脑接口的应用层加密是独立通道。App Groups、HealthKit 和四 target 的真实签名需要相应能力及 profile。模拟器成功不等于 TestFlight 已可安装，也没有证明本应用比苹果自带更省电。
 
 第三方组件和声音模型来源/许可位于 Licenses/，随 Phone bundle 提供并可在设置查看。
+
+项目由 [Jack Qian](https://aimanjack.com/zh/) 维护。
